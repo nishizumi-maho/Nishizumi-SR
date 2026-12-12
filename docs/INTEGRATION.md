@@ -279,6 +279,8 @@ qualify, `"warmup"` → warmup, `"race"` → race, otherwise unknown (weight 0).
 
 ## 7. Corners per lap
 
+Note: on Nordschleife Industriefahrten (TrackID: 249) use 73 corners, not 154. TrackNumTurns and tracks/official_corners.json both give 154, but the race result is 73. At least one more layout is scored at 80. (Thanks to @mvoof for this information)
+
 **`WeekendInfo:TrackNumTurns` from the live session is the number to use.** It
 *is* corners-per-lap, so a layout iRacing adds tomorrow is scored correctly the
 first time it is driven, with no table to maintain on your side.
